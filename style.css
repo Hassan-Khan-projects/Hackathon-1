@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 2%;
+    background-color: rgb(230, 243, 226);
+}
+.container{
+    display: grid;
+    grid-template-areas: "header header"
+                        "about about"
+                        "img-1 img-1"
+    ;
+}
+.header{
+    grid-area: header;
+    background-color: yellow;
+    width: 55%;
+    padding: 1%;
+    position:fixed;
+    right: 20%;
+    border-radius: 10px;
+}
+.header ul{
+    display: flex;
+    list-style-type:none;
+    gap: 20px;
+}
+.header ul li{
+    font-size: large;
+}
+.header ul li:first-child{
+    margin-right: 70px;
+}
+.header ul li:last-child{
+    margin-left: 70px;
+    background-color: black;
+    color: yellow;
+    padding:10px 25px;
+    border-radius: 10px;
+}
+.about{
+    position: relative;
+    top: 100px;
+    grid-area: about;
+    padding: 5px 30%;
+    text-align: center;
+
+}
+.about .h1{
+    font-size: xxx-large;
+    font-weight: bolder;
+    padding: 30px;
+}
+.about a{
+    background-color: rgb(43, 39, 28);
+    color: white;
+    text-decoration: none;
+    padding: 20px 200px;
+    border-radius:10px;
+}
+.img-1{
+    width: 100%;
+    /* height: 100px; */
+    background-color: violet;
+    background: url(.\assets\WhatsApp Image 2025-10-25 at 21.14.17_bd3d350a.jpg);
+    grid-area: img-1;
+    margin: 180px;
+}
